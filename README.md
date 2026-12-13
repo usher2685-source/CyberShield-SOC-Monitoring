@@ -1,85 +1,94 @@
-CyberShield – SOC Security Monitoring System
+🛡️ CyberShield – SOC Security Monitoring System
 
-1. Project Overview
+A Python Flask-based educational cybersecurity project for URL risk analysis, reputation checking, and SOC dashboard monitoring.
 
-CyberShield is an educational cybersecurity project designed to scan website URLs, identify suspicious indicators, and monitor potential security risks through a Security Operations Center (SOC) dashboard.
+🚀 Project Overview
 
-It combines Python, Flask, SQLite, and VirusTotal API integration to provide URL reputation analysis and security reporting.
+CyberShield is a defensive security monitoring application that analyzes website URLs, identifies suspicious indicators, and displays security scan results through a SOC dashboard.
 
-2. Project Objectives
+✨ Features
 
-- Identify potentially suspicious URLs.
-- Analyze URL security indicators.
-- Integrate VirusTotal reputation lookup.
-- Monitor scan activities through a dashboard.
-- Generate PDF security reports.
+- URL Security Scanner
+- Risk Score Analysis
+- VirusTotal API Integration
+- SOC Dashboard
+- Total Scan Statistics
+- Scan History Management
+- PDF Security Report Generation
 
-3. Technologies Used
+🛠️ Technologies Used
 
-Technology| Purpose
-Python| Backend programming
-Flask| Web application
-SQLite| Scan history database
-VirusTotal API| URL reputation lookup
-ReportLab| PDF report generation
-HTML/CSS/JavaScript| Dashboard interface
-Chart.js| Dashboard visualization
+- Python
+- Flask
+- SQLite
+- VirusTotal API
+- HTML, CSS, JavaScript
+- Chart.js
+- ReportLab
 
-4. Main Modules
-
-URL Scanner
-
-Analyzes submitted URLs and calculates a risk score using predefined security indicators.
-
-VirusTotal Integration
-
-Checks available URL reputation information through the VirusTotal API.
+📸 Screenshots
 
 SOC Dashboard
 
-Displays total scans, risk summaries, charts, and recent scan history.
+"Dashboard" (screenshots/dashboard.png)
 
-Database Management
+URL Scanner
 
-Stores scanned URLs, scores, statuses, and timestamps in SQLite.
+"Scanner" (screenshots/scanner.png)
 
-PDF Report Generator
+PDF Security Report
 
-Generates downloadable security reports containing scan summaries and scan history.
+"PDF Report" (screenshots/report.png)
 
-5. System Architecture
+📂 Project Structure
 
-User → Flask Web Application → URL Scanner → Risk Analysis
+CyberShield/
+├── main.py
+├── README.md
+├── requirements.txt
+└── screenshots/
+    ├── dashboard.png
+    ├── scanner.png
+    └── report.png
 
-URL Scanner → SQLite Database → SOC Dashboard
+⚙️ Installation
 
-URL Scanner → VirusTotal API → Reputation Information
+Install the required packages:
 
-SQLite Database → ReportLab → PDF Security Report
+pip install -r requirements.txt
 
-6. Expected Output
+Configure your VirusTotal API key securely using an environment variable named "VT_API_KEY".
 
-- URL scan results.
-- Risk score and status.
-- VirusTotal reputation information when available.
-- SOC dashboard statistics.
-- Scan history.
-- Downloadable PDF reports.
+Run the application:
 
-7. Security and Limitations
+python main.py
 
-- Risk scores are based on predefined indicators and are not proof that a website is malicious.
-- VirusTotal results depend on available reputation data.
-- API keys must be kept private.
-- This project is intended for educational and defensive security monitoring.
-- The local Flask server is intended for local testing, not public production deployment.
+Open the local dashboard:
 
-8. Conclusion
+http://127.0.0.1:5000
 
-CyberShield demonstrates the practical application of Python programming, web development, database management, API integration, and basic cybersecurity monitoring.
+📊 Project Modules
 
-It provides a foundation for learning SOC operations and defensive security analysis.
+1. URL Scanner – Analyzes URL security indicators.
+2. VirusTotal Integration – Retrieves available URL reputation information.
+3. SOC Dashboard – Displays scan statistics and history.
+4. Database – Stores scan records using SQLite.
+5. PDF Generator – Creates downloadable security reports.
 
-Project Name: CyberShield
+🎯 Project Objective
+
+To demonstrate practical knowledge of Python programming, web development, API integration, database management, and defensive cybersecurity monitoring.
+
+🔐 Security Disclaimer
+
+This project is developed for educational and defensive security monitoring purposes.
+
+Risk scores are heuristic indicators and do not guarantee that a website is malicious or safe. Do not publish API keys, passwords, or private scan data.
+
+👨‍💻 Author
+
+CyberShield – Cybersecurity Portfolio Project
+
 Category: Cybersecurity / SOC Monitoring
-Platform: Python Flask Web Application
+Platform: Python Flask
+Project Type: Educational Portfolio Project
